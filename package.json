@@ -1,0 +1,23 @@
+{
+  "name": "proyecto-playwright-pom",
+  "version": "1.0.0",
+  "description": "Proyecto Playwright con POM y CI/CD",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright test --reporter=html",
+    "show-report": "npx playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "pom",
+    "cicd",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "typescript": "^5.0.0"
+  }
+}
